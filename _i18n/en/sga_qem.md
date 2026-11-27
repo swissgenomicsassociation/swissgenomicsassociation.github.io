@@ -29,4 +29,4 @@ Swiss Genomics Association. (2025). *Qualifying Evidence Matrix standard for ver
 }
 ```
 {% endraw %}
-[![DOI](https://zenodo.org/badge/1116700370.svg)](https://doi.org/10.5281/zenodo.17936586)
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17936587.svg)](https://doi.org/10.5281/zenodo.17936587)

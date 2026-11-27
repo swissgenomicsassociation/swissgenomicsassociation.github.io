@@ -63,8 +63,7 @@ To nominate a contribution, email [admin@swissgenomicsassociation.ch](mailto:adm
 
 ## Supporting organisations
 
-Genomics works best when academia, healthcare, and industry can connect their systems and build on shared standards. This seminar brings those communities together to help make that possible.
-We are working with organisations that share this goal and can support the seminar financially or in kind. Supporting organisations will be acknowledged on this page and at the event.
+We are working with organisations that can support the seminar financially or in kind. Supporting organisations will be acknowledged on this page and at the event.
 Support does not influence the scientific programme, SGA guidance, or the Open Omics Awards.
 To discuss support, contact [admin@swissgenomicsassociation.ch](mailto:admin@swissgenomicsassociation.ch).
 

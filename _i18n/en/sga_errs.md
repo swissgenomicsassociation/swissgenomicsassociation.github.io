@@ -49,4 +49,4 @@ Swiss Genomics Association. (2026). *Evidence Ratio Reporting Standard* (SGA-ERR
 
 {% endraw %}
 
-[![DOI](https://zenodo.org/badge/1135132727.svg)](https://doi.org/10.5281/zenodo.18261075)
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18261076.svg)](https://doi.org/10.5281/zenodo.18261076)
